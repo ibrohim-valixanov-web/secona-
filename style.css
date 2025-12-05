@@ -1,0 +1,270 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f9f6f5;
+  color: #111;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #f9f6f5;
+}
+
+.logos {
+  font-weight: 700;
+  font-size: 22px;
+  text-decoration: underline;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #6c63ff;
+}
+
+.icons i {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 8%;
+  background-color: #f9f9f9;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  color: #555;
+  line-height: 1.6;
+  border: 1px solid #d2d2ff;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px;
+  background-color: #111;
+  border: none;
+  color: #fff;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.shopping {
+  background-color: #111;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.shop-btn:hover {
+  background-color: #333;
+}
+
+.hero-image img {
+  width: 450px;
+  border-radius: 10px;
+  
+}
+.logo{
+  width: 100%;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+}
+.logos-logo{
+  display: flex;
+  gap: 130px;
+  margin-left: 125px;
+}
+
+.popular-product{
+  width: 100%;
+  height: 120vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.popular-product-top{
+  width: 100%;
+  height: 20vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 150px;
+}
+
+.product-text p{
+  margin-top: 20px;
+  color: #222222;
+}
+.product-link a{
+  color: #222222;
+}
+
+.popular-product-main{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 150px;
+  gap: 40px;
+}
+
+.product-left{
+  width: 580px;
+  height: 720px;
+
+}
+
+.product-left img{
+  width: 100%;
+  height: 450px;
+
+}
+.product-left h2{
+  margin: 20px 20px;
+}
+
+
+.product-left p{
+  margin-bottom: 25px;
+  margin-left: 20px;
+  color: #555555;
+
+}
+
+.product-bottom{
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.btn{
+  display: flex;
+  gap: 30px;
+}
+
+.btn button{
+  padding: 10px 20px;
+}
+.btn button:nth-child(1){
+  background-color: #402f2c;
+  border: none;
+  color: white;
+}
+.btn button:nth-child(2){
+  background: transparent;
+  border: 2px solid black;
+  color: #402f2c;
+}
+.product-bottom p{
+  margin-top: 30px;
+}
+
+.info{
+  width: 100%;
+  height: 100vh;
+  background-color: #FDF8F5;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.main-info p:first-child{
+  text-decoration: underline;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.nain-info p:last-child{
+  color: #555555;
+  margin-top: 20px;
+}
+
+.perfect-productp{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 0 100px;
+}
+.perfect-text{
+  width: 480px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+}
+.perfect-text p:first-child{
+   font-family: sans-serif;
+   font-size: 40px;
+   color: black;
+}
+.perfect-text p{
+  color: #555555;
+}
+
+.perfect-text button{
+  padding: 10px 20px;
+  background-color: #402F2C;
+  color: white;
+  border: none;
+}
